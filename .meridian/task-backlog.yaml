@@ -7,3 +7,9 @@ tasks:
     priority: P1
     status: done
     path: ".meridian/tasks/TASK-000/"
+
+  - id: TASK-001
+    title: "Create comprehensive Meridian documentation in Vietnamese"
+    priority: P1
+    status: done
+    path: ".meridian/tasks/TASK-001/"

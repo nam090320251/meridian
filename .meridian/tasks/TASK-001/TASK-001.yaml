@@ -1,0 +1,118 @@
+id: TASK-001
+title: "Create comprehensive Meridian documentation in Vietnamese"
+status: in_progress
+priority: P1
+
+objective: >
+  Create a comprehensive documentation file (note/note.md) in Vietnamese that explains
+  the Meridian project's functionality, structure, components, and usage guide based on
+  thorough analysis of the codebase.
+
+constraints:
+  - Must be written in Vietnamese
+  - Must be comprehensive yet easy to understand
+  - Must include practical examples
+  - Must follow Markdown format standards
+
+requirements:
+  - id: R1
+    description: Document project overview and purpose
+    acceptance_criteria: |
+      - Clear explanation of what Meridian is
+      - List of main benefits and problems it solves
+      - Zero-config philosophy explained
+    status: done
+
+  - id: R2
+    description: Document complete project structure
+    acceptance_criteria: |
+      - Full directory tree with explanations
+      - Purpose of each component (.claude/ and .meridian/)
+      - File-by-file breakdown
+    status: done
+
+  - id: R3
+    description: Document hooks system
+    acceptance_criteria: |
+      - All 5 hooks explained (claude-init, session-reload, etc.)
+      - Hook triggers and workflows
+      - Event lifecycle map
+    status: done
+
+  - id: R4
+    description: Document skills system
+    acceptance_criteria: |
+      - task-manager skill complete guide
+      - memory-curator skill complete guide
+      - Script usage examples
+    status: done
+
+  - id: R5
+    description: Document CODE_GUIDE system
+    acceptance_criteria: |
+      - Baseline CODE_GUIDE.md explained
+      - All 3 add-ons documented (Hackathon, Production, TDD)
+      - Precedence rules clear
+    status: done
+
+  - id: R6
+    description: Document complete workflow
+    acceptance_criteria: |
+      - Step-by-step workflow from request to completion
+      - Context preservation through compaction explained
+      - Real-world examples included
+    status: done
+
+  - id: R7
+    description: Document configuration and best practices
+    acceptance_criteria: |
+      - config.yaml options explained
+      - Best practices section
+      - Troubleshooting guide
+      - Quick reference section
+    status: done
+
+deliverables:
+  - File: "note/note.md" (~500-600 lines comprehensive documentation)
+  - Format: Clean Markdown with proper headings, code blocks, tables
+  - Language: Vietnamese throughout
+
+implementation_notes:
+  - "CRITICAL: Use information from comprehensive agent analysis"
+  - "Include: Project overview, structure, hooks, skills, guides, workflow, examples"
+  - "Format: Markdown with emoji for readability, code blocks, tables"
+  - "Reference: Analysis from Plan subagent execution"
+
+risks:
+  - desc: Documentation may be too long or overwhelming
+    mitigation: Use clear structure with table of contents, sections, and quick reference
+
+validation:
+  commands:
+    - ls -la note/note.md
+  manual_steps:
+    - Verify file exists at note/note.md
+    - Check content is in Vietnamese
+    - Verify all sections are included
+    - Check markdown format renders correctly
+
+links:
+  files:
+    - ".meridian/README.md"
+    - ".meridian/CODE_GUIDE.md"
+    - ".claude/hooks/*.py"
+    - ".claude/skills/*/SKILL.md"
+  docs:
+    - ".meridian/prompts/agent-operating-manual.md"
+notes: []
+
+resources:
+  docs:
+    - README.md
+    - .meridian/CODE_GUIDE.md
+    - .claude/skills/task-manager/SKILL.md
+    - .claude/skills/memory-curator/SKILL.md
+  code_paths:
+    - note/note.md (to be created)
+  context_files:
+    - All files in .meridian/ and .claude/
